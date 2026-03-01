@@ -1,82 +1,108 @@
+<div align="center">
+
 # JAY PATEL
-### Business Analytics | Decision Intelligence | Revenue & Cost Optimization
+### Decision Intelligence • Business Analytics • Power BI Architect
+
+</div>
 
 ---
 
-## PROFILE
+## I design analytics systems that scale.
 
-I design analytics systems that influence strategic decisions — not just dashboards that report performance.
+Not just dashboards.  
+Not just KPIs.  
+But structured decision environments.
 
-With 4.5+ years of experience at Smytten, I’ve built and scaled Business Analytics across operations, supply chain, marketing, and leadership functions — driving measurable business outcomes.
-
-My work has directly contributed to:
-- +25% customer retention improvement
-- +20% uplift in Average Order Value
-- 10% cost reduction through process optimization
-- 40% reduction in research analysis time
-- 30% reduction in manual reporting effort
-- 20% reduction in working capital blockage
-
-I specialize in turning fragmented data into structured decision frameworks that leadership can act on with confidence.
+With 4.5+ years of experience driving measurable business impact, I specialize in building scalable Power BI ecosystems, semantic models, and cross-functional analytics frameworks that leadership teams rely on.
 
 ---
 
-## EXPERTISE
+## Business Impact
 
-Decision-Focused Analytics  
-Power BI (Advanced DAX, Modeling, Performance Optimization)  
-SQL (MySQL, SQL Server, BigQuery)  
-Python (Analytics, Automation, Forecasting)  
-Cohort Analysis & Loyalty Analytics  
-Demand Forecasting & Supply Optimization  
-Cost Leakage Identification  
-Cross-Functional KPI Architecture  
+- +25% Customer Retention through Loyalty Analytics
+- +20% Increase in Average Order Value
+- 10% Organizational Cost Reduction
+- 40% Faster Research Analysis via Standardized Frameworks
+- 30% Reduction in Manual Reporting
+- 20% Working Capital Optimization through Forecasting
 
----
-
-## CONSULTING
-
-I work with growing businesses that need clarity before speed.
-
-If your organization:
-- Has dashboards but lacks decision alignment  
-- Struggles with cross-functional data inconsistency  
-- Needs structured KPI frameworks  
-- Wants to identify cost leakages & inefficiencies  
-- Is scaling without analytics maturity  
-
-I help design analytics systems that support executive-level decisions.
-
-Selective consulting engagements only.
+Analytics is valuable only when it changes outcomes.
 
 ---
 
-## CURRENT FOCUS
+## What Sets Me Apart
 
-- Advanced Python for analytics automation  
-- Decision intelligence frameworks  
-- Scalable BI architecture  
-- Executive-level performance reporting  
+### Power BI Architecture
+- Advanced DAX modeling  
+- Scalable semantic model design  
+- Star schema optimization  
+- Performance tuning  
+- Row-level security & governance  
+- Enterprise-grade dashboard UX  
+
+### Decision Framework Design
+- KPI architecture across departments  
+- Trade-off modeling for leadership  
+- Cost leakage identification  
+- Cohort & retention analytics  
+- Executive reporting systems  
+
+### Data & Automation
+- SQL (MySQL, SQL Server, BigQuery)  
+- Python (Analytics, Forecasting, Automation)  
+- Advanced Excel & Power Query  
+
+Tools don’t create clarity.  
+Structured thinking does.
 
 ---
 
-## SELECTED WORK
+## Philosophy
 
-This GitHub includes:
-- Business analytics case studies
-- SQL-based performance analysis
-- Forecasting models
-- Dashboard architecture examples
-- Structured decision frameworks
+Most dashboards answer:
+"What happened?"
 
----
+I focus on:
+- Why it happened  
+- What trade-offs exist  
+- What breaks next  
+- What leadership should prioritize  
 
-## CONNECT
-
-LinkedIn: linkedin.com/in/jay-patel-41252a186  
-Email: jaypatel55598@gmail.com  
+Good BI informs.  
+Great BI influences.
 
 ---
 
-> Strong analytics does not report history.  
-> It reduces uncertainty.
+## Select Consulting
+
+I collaborate with growing companies that:
+
+- Have dashboards but lack decision alignment  
+- Need scalable semantic models  
+- Are scaling without KPI discipline  
+- Want to reduce cost leakages & inefficiencies  
+- Require executive-level performance systems  
+
+Selective engagements only.
+
+---
+
+## Current Direction
+
+- Advanced Python-based analytics automation  
+- Enterprise BI architecture  
+- Decision intelligence systems  
+- Analytics leadership trajectory  
+
+---
+
+<div align="center">
+
+LinkedIn • linkedin.com/in/jay-patel-41252a186  
+Email • jaypatel55598@gmail.com  
+
+</div>
+
+---
+
+> If your dashboards don’t change decisions, they’re decoration.
