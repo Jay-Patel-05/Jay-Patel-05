@@ -1,91 +1,82 @@
-<div align="center">
-
 # JAY PATEL
-### Business Analytics • Decision Intelligence • Revenue & Cost Optimization
-
-</div>
+### Business Analytics | Decision Intelligence | Revenue & Cost Optimization
 
 ---
 
-## I build analytics that influence executive decisions.
+## PROFILE
 
-Not dashboards.  
-Not reports.  
-Decision systems.
+I design analytics systems that influence strategic decisions — not just dashboards that report performance.
 
-With 4.5+ years of experience at Smytten, I’ve worked across supply chain, operations, marketing, and leadership functions — designing analytics frameworks that drive measurable business impact.
+With 4.5+ years of experience at Smytten, I’ve built and scaled Business Analytics across operations, supply chain, marketing, and leadership functions — driving measurable business outcomes.
 
-**Selected outcomes:**
+My work has directly contributed to:
+- +25% customer retention improvement
+- +20% uplift in Average Order Value
+- 10% cost reduction through process optimization
+- 40% reduction in research analysis time
+- 30% reduction in manual reporting effort
+- 20% reduction in working capital blockage
 
-- +25% Customer Retention  
-- +20% Average Order Value  
-- 10% Cost Reduction  
-- 40% Faster Research Analysis  
-- 30% Reduction in Manual Reporting  
-- 20% Lower Working Capital Blockage  
-
----
-
-## What I Specialize In
-
-**Decision Architecture**  
-Designing KPI systems that align teams with business strategy.
-
-**Revenue & Loyalty Analytics**  
-Cohort modeling, retention uplift, AOV optimization.
-
-**Cost & Efficiency Analytics**  
-Leakage detection, process optimization, resource allocation.
-
-**Forecasting & Planning**  
-Demand modeling, supply optimization, capital efficiency.
+I specialize in turning fragmented data into structured decision frameworks that leadership can act on with confidence.
 
 ---
 
-## Technical Foundation
+## EXPERTISE
 
-Power BI (Advanced DAX, Modeling, Optimization)  
+Decision-Focused Analytics  
+Power BI (Advanced DAX, Modeling, Performance Optimization)  
 SQL (MySQL, SQL Server, BigQuery)  
 Python (Analytics, Automation, Forecasting)  
-Excel (Advanced Modeling)  
-
-Tools are secondary.  
-Business context comes first.
+Cohort Analysis & Loyalty Analytics  
+Demand Forecasting & Supply Optimization  
+Cost Leakage Identification  
+Cross-Functional KPI Architecture  
 
 ---
 
-## Consulting
+## CONSULTING
 
-I work selectively with growing businesses that need clarity before speed.
+I work with growing businesses that need clarity before speed.
 
-If your company:
+If your organization:
 - Has dashboards but lacks decision alignment  
-- Is scaling without KPI maturity  
-- Suspects hidden cost leakages  
-- Needs structured performance architecture  
+- Struggles with cross-functional data inconsistency  
+- Needs structured KPI frameworks  
+- Wants to identify cost leakages & inefficiencies  
+- Is scaling without analytics maturity  
 
-I design analytics systems that leadership can rely on.
+I help design analytics systems that support executive-level decisions.
+
+Selective consulting engagements only.
 
 ---
 
-## Current Direction
+## CURRENT FOCUS
 
-Building deeper capabilities in:
-- Python-driven analytics automation  
-- Executive performance reporting systems  
-- Scalable BI architecture  
+- Advanced Python for analytics automation  
 - Decision intelligence frameworks  
+- Scalable BI architecture  
+- Executive-level performance reporting  
 
 ---
 
-<div align="center">
+## SELECTED WORK
 
-LinkedIn • linkedin.com/in/jay-patel-41252a186  
-Email • jaypatel55598@gmail.com  
-
-</div>
+This GitHub includes:
+- Business analytics case studies
+- SQL-based performance analysis
+- Forecasting models
+- Dashboard architecture examples
+- Structured decision frameworks
 
 ---
 
-> Strong analytics reduces uncertainty.  
-> Great analytics improves judgment.
+## CONNECT
+
+LinkedIn: linkedin.com/in/jay-patel-41252a186  
+Email: jaypatel55598@gmail.com  
+
+---
+
+> Strong analytics does not report history.  
+> It reduces uncertainty.
