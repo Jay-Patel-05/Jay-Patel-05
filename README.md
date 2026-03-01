@@ -1,27 +1,91 @@
-# 💫 About Me:
-I’m currently working at Smytten<br>I’m Power BI Developer and Expert in it<br>I’m currently learning Python<br>Ask me anything about Business Analysis & BI
+<div align="center">
 
+# JAY PATEL
+### Business Analytics • Decision Intelligence • Revenue & Cost Optimization
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/jay-patel-41252a186) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:jaypatel55598@gmail.com) 
-
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Jay-Patel-05&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Jay-Patel-05&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Jay-Patel-05&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Jay-Patel-05&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Jay-Patel-05&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Jay-Patel-05&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## I build analytics that influence executive decisions.
+
+Not dashboards.  
+Not reports.  
+Decision systems.
+
+With 4.5+ years of experience at Smytten, I’ve worked across supply chain, operations, marketing, and leadership functions — designing analytics frameworks that drive measurable business impact.
+
+**Selected outcomes:**
+
+- +25% Customer Retention  
+- +20% Average Order Value  
+- 10% Cost Reduction  
+- 40% Faster Research Analysis  
+- 30% Reduction in Manual Reporting  
+- 20% Lower Working Capital Blockage  
+
+---
+
+## What I Specialize In
+
+**Decision Architecture**  
+Designing KPI systems that align teams with business strategy.
+
+**Revenue & Loyalty Analytics**  
+Cohort modeling, retention uplift, AOV optimization.
+
+**Cost & Efficiency Analytics**  
+Leakage detection, process optimization, resource allocation.
+
+**Forecasting & Planning**  
+Demand modeling, supply optimization, capital efficiency.
+
+---
+
+## Technical Foundation
+
+Power BI (Advanced DAX, Modeling, Optimization)  
+SQL (MySQL, SQL Server, BigQuery)  
+Python (Analytics, Automation, Forecasting)  
+Excel (Advanced Modeling)  
+
+Tools are secondary.  
+Business context comes first.
+
+---
+
+## Consulting
+
+I work selectively with growing businesses that need clarity before speed.
+
+If your company:
+- Has dashboards but lacks decision alignment  
+- Is scaling without KPI maturity  
+- Suspects hidden cost leakages  
+- Needs structured performance architecture  
+
+I design analytics systems that leadership can rely on.
+
+---
+
+## Current Direction
+
+Building deeper capabilities in:
+- Python-driven analytics automation  
+- Executive performance reporting systems  
+- Scalable BI architecture  
+- Decision intelligence frameworks  
+
+---
+
+<div align="center">
+
+LinkedIn • linkedin.com/in/jay-patel-41252a186  
+Email • jaypatel55598@gmail.com  
+
+</div>
+
+---
+
+> Strong analytics reduces uncertainty.  
+> Great analytics improves judgment.
